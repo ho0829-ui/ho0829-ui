@@ -80,7 +80,7 @@
     <td width="50%" valign="top">
       <a href="https://github.com/ho0829-ui/driveatlas-FOGO"><img src="./assets/thumb-fogo.jpg" alt="FOGO 화면"></a>
       <br><a href="https://github.com/ho0829-ui/driveatlas-FOGO"><b>FOGO</b></a> · 현대·기아 Pleos 공모전 · 팀
-      <br>달린 곳만 안개가 걷히는 차량용 지도 앱. 주행한 길을 1km 블록으로만 기록하고, 명소에 처음 도착하면 탑승권과 수집품을 줍니다. 기어·문·와이퍼 같은 차량 신호로 그날의 여행을 남깁니다.
+      <br>달린 곳만 안개가 걷히는 차량용 지도 앱. 주행한 길을 1km 블록으로만 기록하고, 명소에 처음 도착하면 탑승권과 수집품을 줍니다. 기어·문·와이퍼 같은 차량 신호로 그날의 여행을 남깁니다. 공모전 규정·Pleos SDK·운전 통계 조사와 서비스 소개 구성안을 맡고, 인트로 영상을 다듬었습니다.
       <br><br><code>Kotlin</code> <code>Android Automotive</code> <code>Pleos SDK</code>
     </td>
   </tr>
