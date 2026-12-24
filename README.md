@@ -14,36 +14,51 @@
 
 ## Tech Stack
 
-**Infra**&nbsp;
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/AWS_EC2-232F3E?style=flat-square" alt="AWS EC2"></a>
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"></a>
-<a href="https://github.com/ho0829-ui/sudo-quest"><img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"></a>
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white" alt="Caddy"></a>
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white" alt="k6"></a>
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"></a>
-
-**Backend**&nbsp;
-<a href="https://github.com/ho0829-ui/drpatch"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
-<a href="https://github.com/ho0829-ui/drpatch"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"></a>
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django"></a>
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"></a>
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"></a>
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery"></a>
-<a href="https://github.com/ho0829-ui/drpatch"><img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"></a>
-
-**AI**&nbsp;
-<a href="https://github.com/ho0829-ui/sudo-quest"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph"></a>
-<a href="https://github.com/ho0829-ui/sudo-quest"><img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" alt="ChromaDB"></a>
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square" alt="pgvector"></a>
-<a href="https://github.com/ho0829-ui/ai-challenge-2"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"></a>
-
-**Frontend · App**&nbsp;
-<a href="https://github.com/ho0829-ui/sudo-quest"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"></a>
-<a href="https://github.com/ho0829-ui/sudo-quest"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></a>
-<a href="https://github.com/ho0829-ui/pjt-fin"><img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js"></a>
-<a href="https://github.com/ho0829-ui/drpatch"><img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"></a>
-<a href="https://github.com/ho0829-ui/driveatlas-FOGO"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"></a>
+<table>
+  <tr>
+    <td nowrap><b>Infra</b></td>
+    <td width="100%">
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Aaws"><img src="https://img.shields.io/badge/AWS_EC2-232F3E?style=flat-square" alt="AWS EC2"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Adocker"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Alinux"><img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Acaddy"><img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white" alt="Caddy"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Agithub-actions"><img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Ak6"><img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white" alt="k6"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"></a>
+    </td>
+  </tr>
+  <tr>
+    <td nowrap><b>Backend</b></td>
+    <td width="100%">
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Apython"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Afastapi"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Adjango"><img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Apostgresql"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Aredis"><img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Acelery"><img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Asqlite"><img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"></a>
+    </td>
+  </tr>
+  <tr>
+    <td nowrap><b>AI</b></td>
+    <td width="100%">
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Alanggraph"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Achromadb"><img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" alt="ChromaDB"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Apgvector"><img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square" alt="pgvector"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Apytorch"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"></a>
+    </td>
+  </tr>
+  <tr>
+    <td nowrap><b>Frontend · App</b></td>
+    <td width="100%">
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Areact"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Atypescript"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Avue"><img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Athreejs"><img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"></a>
+      <a href="https://github.com/ho0829-ui?tab=repositories&q=topic%3Akotlin"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"></a>
+    </td>
+  </tr>
+</table>
 
 ## Projects
 
