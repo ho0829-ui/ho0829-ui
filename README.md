@@ -58,7 +58,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ho0829-ui/pjt-fin"><img src="./assets/thumb-comwonjeong.jpg" alt="컴원정 화면"></a>
+      <a href="https://github.com/ho0829-ui/pjt-fin"><img src="./assets/thumb-comwonjeong-main.jpg" alt="컴원정 화면"></a>
       <br><a href="https://github.com/ho0829-ui/pjt-fin"><b>컴원정</b></a> · SSAFY 최종 관통 · 2인 (조장) · <a href="https://comwonjeong.duckdns.org">서비스</a>
       <br>시뮬레이터로 CS를 실험하고 AI 조교에게 묻는 학습 서비스. CI·배포, 인증, AI 조교(RAG)와 관제실을 맡았습니다. EC2 1대에 Docker Compose와 HTTPS로 배포했고, 동시 100명 조회 부하에서 p95 230ms·실패 0건을 확인했습니다. AI 조교 검색은 질문 51개 중 96%에서 상위 5개 안에 정답 자료를 찾았습니다.
       <br><br><code>Django</code> <code>Vue</code> <code>PostgreSQL</code> <code>Redis</code> <code>AWS EC2</code> <code>Docker</code>
